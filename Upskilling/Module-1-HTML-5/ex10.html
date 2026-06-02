@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Debugging Example</title>
+</head>
+
+<body>
+
+    <h2>Chrome DevTools Debugging</h2>
+
+    <button onclick="calculate()">
+        Click Here
+    </button>
+
+    <p id="result"></p>
+
+    <script>
+
+        function calculate() {
+
+            let a = 10;
+            let b = 20;
+            let sum = a + b;
+
+            console.log("Value of A:", a);
+            console.log("Value of B:", b);
+            console.log("Sum:", sum);
+
+            document.getElementById("result").innerHTML =
+                "Sum = " + sum;
+        }
+
+    </script>
+
+</body>
+
+</html>

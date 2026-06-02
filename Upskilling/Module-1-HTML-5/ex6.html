@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Event Feedback</title>
+</head>
+
+<body>
+
+    <h2>Event Feedback Form</h2>
+
+    Phone Number:
+    <input type="text" onblur="validatePhone()">
+
+    <br><br>
+
+    Select Event:
+    <select onchange="showFee(this.value)">
+        <option value="">Choose Event</option>
+        <option value="100">Music Event</option>
+        <option value="200">Sports Event</option>
+    </select>
+
+    <p id="fee"></p>
+
+    <img src="event.jpg" width="150"
+        ondblclick="enlargeImage(this)">
+
+    <br><br>
+
+    <textarea onkeyup="countCharacters(this)"
+        placeholder="Enter Feedback"></textarea>
+
+    <p>Characters: <span id="count">0</span></p>
+
+    <button onclick="submitFeedback()">Submit</button>
+
+    <script>
+
+        function validatePhone() {
+            alert("Phone Number Validated");
+        }
+
+        function showFee(value) {
+            document.getElementById("fee").innerHTML =
+                "Event Fee: ₹" + value;
+        }
+
+        function submitFeedback() {
+            alert("Feedback Submitted Successfully");
+        }
+
+        function enlargeImage(img) {
+            img.width = 300;
+        }
+
+        function countCharacters(text) {
+            document.getElementById("count").innerHTML =
+                text.value.length;
+        }
+
+    </script>
+
+</body>
+
+</html>
